@@ -1,0 +1,11 @@
+txn_id,response_code,timestamp,error_message,upi_ref,payer_vpa,payee_vpa,note
+TXN001,00,2026-07-05T09:15:24+05:30,,UPIREF100001,user1@paytm,merch101@upi,
+TXN002,00,2026-07-05T09:18:47+05:30,,,,,"card transaction, UPI log not applicable"
+TXN003,05,2026-07-05T09:22:12+05:30,Insufficient funds,,user2@phonepe,merch101@upi,
+TXN005,00,2026-07-05T10:13:01+05:30,,UPIREF100005,user3@gpay,merch104@upi,
+TXN007,00,2026-07-05T11:02:46+05:30,,UPIREF100007,user4@paytm,merch105@upi,
+TXN008,99,2026-07-05T11:15:09+05:30,Timeout at issuer,,user5@phonepe,merch101@upi,
+TXN009,05,2026-07-05T11:30:57+05:30,Insufficient funds,,user6@gpay,merch103@upi,
+TXN011,00,2026-07-05T12:18:35+05:30,,UPIREF100011,user7@paytm,merch104@upi,
+TXN013,00,2026-07-05T13:02:50+05:30,,UPIREF100013,user8@phonepe,merch107@upi,
+TXN015,00,2026-07-05T13:55:44+05:30,,UPIREF100015,user9@gpay,merch101@upi,
